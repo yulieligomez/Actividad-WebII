@@ -1,0 +1,12 @@
+<h1>{{nombre}}</h1>
+<p>{{edad}}</p>
+<p>{{ciudad}}</p>
+<p>{{activo}}</p>
+<button (click)="boton()" [class.boton]="activo">boton</button>
+<p [style.color]="activo? `green`: `red`">
+    {{nombre}}
+</p>
+<div [class.destacado]="estaDestacado"
+ (click)="toggleDestacado()">
+    Click para destacar
+</div>
